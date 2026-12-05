@@ -1,0 +1,54 @@
+name: 缺陷报告
+description: 有东西不工作时用这个模板
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。安全漏洞请不要用这个模板，见[安全策略](https://github.com/chenyuegu/prompt-rewriter/blob/main/SECURITY.md)。
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      description: 运行 `winver` 可以看到
+      placeholder: "Windows 11 24H2（26100）"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Prompt Rewriter 版本
+      placeholder: "安装包版本或提交号"
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: 目标应用
+      description: 出问题的输入框所在的应用与版本
+      placeholder: "应用名称与版本"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 现象
+      description: 发生了什么？预期是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 按 Ctrl+Alt+E
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: 如有日志请附上。贴之前先去掉不想公开的内容。
+      render: shell

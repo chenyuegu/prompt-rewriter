@@ -1,0 +1,14 @@
+/* 设计 token 单点定义：单色，明暗跟随系统 */
+:root {
+  color-scheme: light dark;
+  --color-bg: #ffffff;
+  --color-fg: #111111;
+  --font-sans: system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #161616;
+    --color-fg: #f2f2f2;
+  }
+}
